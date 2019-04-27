@@ -9,6 +9,7 @@ We may at some point expose an 'experimental-use-at-your-own-risk' configuration
 
 Configs for us to track compatibility - feel free to add yours!
 - https://github.com/NullVoxPopuli/dotfiles/blob/master/home/.config/nvim/init.vim
+- https://github.com/CrossR/dotfiles/tree/master/neovim/.config/nvim
 
 
 
