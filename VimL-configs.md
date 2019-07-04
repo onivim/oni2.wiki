@@ -41,7 +41,7 @@ And then some plugins we likely won't target supporting:
 
 If there are users or VimL developers interested in leveraging some of the VSCode Extension Protocol support from VimL plugins, we could consider adding extensions to support this. 
 
-__Let us know if you have ideas by [opening an issue](https://github.com/onivim/oni2/issues) - your feedback will help shape what we end up building!
+__Let us know if you have ideas by [opening an issue](https://github.com/onivim/oni2/issues)__ - your feedback will help shape what we end up building!
 
 
 
