@@ -35,7 +35,7 @@ And then some plugins we likely won't target supporting:
 - [ALE](https://github.com/w0rp/ale) - the linter / LSP functionality would be handled by Onivim 2's VSCode extension host integration.
 - [coc.nvim](https://github.com/neoclide/coc.nvim) - the LSP support would be handled by Onivim 2's VSCode extension host integration.
 - Vim colorschemes (we'll support [VSCode Color Themes](https://code.visualstudio.com/docs/getstarted/themes) instead, which also specify theming UI elements)
-- Vim syntax highlighting (we'll support [Textmate Themes](https://macromates.com/manual/en/themes) and maybe [Tree-Sitter](https://github.com/tree-sitter/tree-sitter) down the road)
+- Vim syntax highlighting (we'll support [Textmate Themes](https://macromates.com/manual/en/themes) and [Tree-Sitter](https://github.com/tree-sitter/tree-sitter))
 
 ## VimL extensions
 
