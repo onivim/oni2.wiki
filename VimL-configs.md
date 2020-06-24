@@ -25,6 +25,7 @@ Configs for us to track compatibility - feel free to add yours!
 - https://github.com/CrossR/dotfiles/tree/master/neovim/.config/nvim
 - https://github.com/MikaAK/dotfiles/blob/master/nvim/init.vim
 - https://github.com/tweetjay/dotfiles/blob/master/vim/vimrc
+- https://github.com/ELLIOTTCABLE/System/blob/master/Dotfiles/vimrc
 
 ## VimL Plugin support
 
