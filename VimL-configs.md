@@ -27,6 +27,7 @@ Configs for us to track compatibility - feel free to add yours!
 - https://github.com/tweetjay/dotfiles/blob/master/vim/vimrc
 - https://github.com/ELLIOTTCABLE/System/blob/master/Dotfiles/vimrc
 - https://bitbucket.org/JozephS/dotfiles/src/master/.config/nvim/init.vim
+- https://github.com/bangarangler/stow-dotfiles
 
 ## VimL Plugin support
 
