@@ -37,6 +37,7 @@ Even though we are implementing first-class support for the [VSCode Extension Ho
 
 Some target plugins we'd like to support:
 - Text object plugins - [targets.vim](https://github.com/wellle/targets.vim), [surround.vim](https://github.com/tpope/vim-surround), [vim-sandwich](https://github.com/machakann/vim-sandwich)
+- vim-test: https://github.com/vim-test/vim-test
 
 And then some plugins we likely won't target supporting:
 - [ALE](https://github.com/w0rp/ale) - the linter / LSP functionality would be handled by Onivim 2's VSCode extension host integration.
