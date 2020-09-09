@@ -30,6 +30,7 @@ Configs for us to track compatibility - feel free to add yours!
 - https://github.com/bangarangler/stow-dotfiles
 - https://github.com/nwaywood/dotfiles/blob/master/config/nvim/init.vim
 - https://github.com/kstevens715/dot-files/blob/master/init.vim
+- https://github.com/benjie/dotfiles/blob/master/init.vim
 
 ## VimL Plugin support
 
