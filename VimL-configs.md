@@ -32,6 +32,7 @@ Configs for us to track compatibility - feel free to add yours!
 - https://github.com/kstevens715/dot-files/blob/master/init.vim
 - https://github.com/benjie/dotfiles/blob/master/init.vim
 - https://github.com/avimmer/dotvim/blob/master/init.vim
+- https://github.com/znculee/dotfiles/blob/master/vim/.vimrc
 
 ## VimL Plugin support
 
