@@ -34,6 +34,7 @@ Configs for us to track compatibility - feel free to add yours!
 - https://github.com/avimmer/dotvim/blob/master/init.vim
 - https://github.com/znculee/dotfiles/blob/master/vim/.vimrc
 - https://github.com/ppwwyyxx/dotvim/blob/master/vimrc
+- https://gitlab.com/goetzc/.dotfiles/-/blob/main/nvim/.config/nvim/plugin/00-general.vim
 
 ## VimL Plugin support
 
